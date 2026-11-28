@@ -1,6 +1,6 @@
 // 자동 생성 파일 (vite.web.config.ts)
-const CACHE = 'schedule-memo-mx0hcfrl'
-const FILES = ["./","./index-Dce9KLLi.css","./index-Blck1EBu.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./apple-touch-icon.png"]
+const CACHE = 'schedule-memo-mx0hqepq'
+const FILES = ["./","./index-Dq57bic8.css","./index-mBjw-p92.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./apple-touch-icon.png"]
 const INDEX = new URL('./', self.location).href
 
 self.addEventListener('install', (e) => {
